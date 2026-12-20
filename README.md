@@ -151,6 +151,7 @@ The building blocks of a free voice-in, voice-out agent pipeline.
 | 48 | **Whisper large-v3** | Best open speech-to-text (STT), 90+ languages | MIT | Self-host weights | [Hugging Face](https://huggingface.co/openai/whisper-large-v3) |
 | 49 | **Kokoro-82M** | Lightweight, fast open text-to-speech (TTS) | Apache 2.0 | Self-host weights | [Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) |
 | 50 | **Piper TTS** | Fully local, real-time TTS for low-power voice agents | MIT | Self-host weights | [GitHub](https://github.com/rhasspy/piper) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | Freemium | Freemium | [remyndai.com](https://remyndai.com) |
 
 ---
 
